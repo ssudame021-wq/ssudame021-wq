@@ -45,8 +45,8 @@
 
 <p align="center">
 
-<a href="linkedin.com/in/shamal-sudame-371912281">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+<a href="https://www.linkedin.com/in/shamal-sudame-371912281">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
 <a href="https://github.com/ssudame021-wq">
