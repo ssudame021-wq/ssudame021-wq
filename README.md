@@ -12,15 +12,8 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-4051B5?style=flat-square)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
-![PyArrow](https://img.shields.io/badge/PyArrow-FF6F00?style=flat-square)
-![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=flat-square)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-008000?style=flat-square)
-
 ### 📊 Data Visualization & BI
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
@@ -33,8 +26,6 @@
 ### 🗄️ Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 
 ### 📈 Data Analysis Techniques
@@ -43,14 +34,12 @@
 ![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-00BFA6?style=flat-square)
 ![Data Wrangling](https://img.shields.io/badge/Data_Wrangling-8A2BE2?style=flat-square)
 ![Statistics](https://img.shields.io/badge/Statistics-4169E1?style=flat-square)
-![Hypothesis Testing](https://img.shields.io/badge/Hypothesis_Testing-E91E63?style=flat-square)
 ![Data Visualization](https://img.shields.io/badge/Data_Visualization-FF9800?style=flat-square)
 
 ### 📓 Analysis Environments
 
 ![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 
 <h2 align="center">🌐 Connect With Me</h2>
 
