@@ -1,7 +1,7 @@
 
 ## Hi there 👋
 
-<!--
+
 **ssudame021-wq/ssudame021-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 
